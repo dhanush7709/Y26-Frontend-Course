@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+<body>
+    <h2>Student Registration Form</h2>
+
+    <form action="#" method="post">
+
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            <label>Student Name:</label>
+            <input type="text" name="name" placeholder="Enter Name">
+            <br><br>
+
+            <label>KL Registration ID:</label>
+            <input type="text" name="id" placeholder="Enter ID Number">
+            <br><br>
+
+            <label>Email:</label>
+            <input type="email" name="email" placeholder="username@gmail.com">
+            <br><br>
+
+
+            <label>Password:</label>
+            <input type="password" name="password" placeholder="Enter Password">
+            <br><br>
+
+            <label >Mobile Number:</label>
+            <input type="tel" name="telephone" placeholder="Enter Mobile Number">
+            <br><br>
+
+            <label >Age:</label>
+            <input type="number" name="age">
+            <br><br>
+
+            <label> Date of Birth:</label>
+            <input type="date" name="dob">
+            <br><br>
+
+            <label>Preferred Time:</label>
+            <input type="time" name="timr">
+            <br><br>
+
+            <label>Interview Date and Time:</label>
+            <input type="datetime-local" name="interview" id="">
+            <br><br>
+
+            <label >Joining Month:</label>
+            <input type="month" name="month">
+            <br><br>
+
+            <label >Website:</label>
+            <input type="url" placeholder="Enter Website URL">
+            <br><br>
+
+            <label>Search:</label>
+            <input type="search" name="search" placeholder="Search Here">
+            <br><br>
+
+        <label>Favorite Color:</label>
+        <input type="color" name="color">
+        <br><br>
+
+        <label>Upload Photo:</label>
+        <input type="file" name="photo">
+        <br><br>
+
+        <label>Skill Level:</label>
+        <input type="range" name="skill" min="0" max="100">
+        <br><br>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Academic Information</legend>
+
+            <label>Gender:</label>
+            <input type="radio" name="gender" value="Male">Male
+            <input type="radio" name="gender" value="Female">Female
+            <input type="radio" name="gender" value="Other">Other
+            <br><br>
+            
+            <label>Skills:</label>
+            <input type="checkbox" name="skills" value="Java">Java
+            <input type="checkbox" name="skills" value="Python">Pyhton
+            <input type="checkbox" name="skills" value="HTML">HTML
+            <br><br>
+
+            <label>Department:</label>
+            <select name="department" id="">
+                <option value="">Select Department</option>
+                <optgroup label="Engineering">
+                        <option value="">CSE</option>
+                        <option value="">ECE</option>
+                        <option value="">EEE</option>
+                </optgroup>
+                <optgroup label="Other">
+                    <option value="">MBA</option>
+                    <option value="">BBA</option>
+                </optgroup>
+            </select>
+            <br><br>
+
+
+        </fieldset>
+    </form>
+    
+</body>
+</html>

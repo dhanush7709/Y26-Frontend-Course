@@ -1,0 +1,31 @@
+body{
+    background-color: lightskyblue;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: rgb(255, 94, 0);
+}
+h2{
+    color: cadetblue;
+}
+h3{
+    color: blue;
+}
+th{
+    font-family: 'Times New Roman', Times, serif;
+    color: darkgreen;
+    background-color: pink;
+}
+tr{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: rgb(255, 0, 55);
+}
+caption{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: burlywood;
+}
+table td:nth-child(1), 
+  table th:nth-child(1) {
+    background-color: #ffe5e5;
+}
+
+
+

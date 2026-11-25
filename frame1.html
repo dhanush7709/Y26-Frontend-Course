@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Website</title>
+
+    <style>
+        body {
+            margin: 10px;
+            font-family: Arial;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        iframe {
+            border: none;
+        }
+
+        .header {
+            width: 100%;
+            height: 45px;
+        }
+
+        .main {
+            display: flex;
+            flex-direction: row;
+            gap: 5px;
+            height: 170px;
+        }
+
+        .left {
+            width: 25%;
+            height: 170px;
+        }
+
+        .right {
+            width: 75%;
+            height: 170px;
+        }
+
+        .footer {
+            width: 100%;
+            height: 50px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <iframe class="header" src="top.html"></iframe>
+
+    <div class="main">
+        <iframe class="left" src="left.html"></iframe>
+
+        <iframe class="right" src="right.html"></iframe>
+    </div>
+
+    <iframe class="footer" src="bottom.html"></iframe>
+
+</body>
+</html>
