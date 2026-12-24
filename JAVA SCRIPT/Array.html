@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Array Methods</title>
+</head>
+<body>
+
+    <h2>JavaScript Array Methods</h2>
+
+    <script>
+
+        // Original array of student marks
+        let marks = [35, 80, 45, 90, 25, 60];
+
+        document.write("<h3>Original Marks</h3>");
+        document.write(marks);
+
+        // 1. filter() - Select passed students
+        let passed = marks.filter(mark => mark >= 40);
+
+        document.write("<h3>Passed Students</h3>");
+        document.write(passed);
+
+        // 2. map() - Add 5 grace marks
+        let updatedMarks = marks.map(mark => mark + 5);
+
+        document.write("<h3>Marks After Adding 5 Grace Marks</h3>");
+        document.write(updatedMarks);
+
+        // 3. reduce() - Calculate total marks
+        let total = marks.reduce((sum, mark) => sum + mark, 0);
+
+        document.write("<h3>Total Marks</h3>");
+        document.write(total);
+
+    </script>
+
+</body>
+</html>
